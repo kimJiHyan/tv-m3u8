@@ -1,8 +1,12 @@
 #EXTM3U
 KBS1,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+KBS1-02,http://141.164.53.195/live/get_channel.php?channel=kbs1
 KBS2,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+KBS2-02,http://141.164.53.195/live/get_channel.php?channel=kbs2
 SBS,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+SBS-02,http://141.164.53.195/live/get_channel.php?channel=sbs
 MBC,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
+MBC-02,http://141.164.53.195/live/get_channel.php?channel=mbc
 KBSWorld,http://koreatv.dothome.co.kr/kbsworld.php
 KBSStory,http://koreatv.dothome.co.kr/kbsstory.php
 KBSLife,http://koreatv.dothome.co.kr/kbslife.php
